@@ -3,7 +3,7 @@
 
 package:
   name: r-prophet
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8f4fcb32bfd17537b19f5b41c0d92bde943cd6347211b8073f1d129ecaf4b12b
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
